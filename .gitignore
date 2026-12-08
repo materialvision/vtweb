@@ -3,3 +3,9 @@ _site
 .jekyll-cache
 .jekyll-metadata
 vendor
+
+# Migration scratch — regenerable, not part of the deployed site.
+# (crawler.py / extract.py / download_images.py / generate_pages.py are kept;
+#  the raw crawl cache and intermediate outputs are not committed.)
+tools/migration/raw-cache/
+tools/migration/out/

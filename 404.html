@@ -1,25 +1,30 @@
 ---
-permalink: /404.html
 layout: default
+title: "Page not found"
+description: "The page you were looking for could not be found."
+sitemap: false
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
+<div class="vt-404" style="text-align:center; padding:40px 0;">
+  <h1 style="font-family:var(--sans); text-transform:uppercase; letter-spacing:6px; font-size:28px;">404</h1>
+  <p>That page could not be found. It may have moved, or the link may be out of date.</p>
+  <p><a href="{{ '/' | relative_url }}">&larr; Back to the home page</a></p>
 </div>
+
+<script>
+/* Rescue legacy extension-less URLs.
+   The original Squarespace site used paths like /about-us (no trailing slash).
+   This static build uses directory-style /about-us/ . If a host delivers a
+   404 for a slash-less path, transparently try the trailing-slash version
+   once, so old bookmarks and external links keep working. */
+(function () {
+  try {
+    var p = location.pathname;
+    if (p === "/" || p.endsWith("/")) return;          // nothing to do
+    if (/\.[a-zA-Z0-9]+$/.test(p)) return;             // looks like a file
+    if (sessionStorage.getItem("vt404") === p) return; // already tried once
+    sessionStorage.setItem("vt404", p);
+    location.replace(p + "/" + location.search + location.hash);
+  } catch (e) { /* sessionStorage blocked — stay on 404 */ }
+})();
+</script>

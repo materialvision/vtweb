@@ -1,0 +1,642 @@
+[
+ {
+  "path": "/",
+  "url": "https://verdensteatret.com/",
+  "slug": "index",
+  "status": 200,
+  "bytes": 73374,
+  "title": "Verdensteatret"
+ },
+ {
+  "path": "/about-us",
+  "url": "https://verdensteatret.com/about-us",
+  "slug": "about-us",
+  "status": 200,
+  "bytes": 79308,
+  "title": "About us &mdash; Verdensteatret"
+ },
+ {
+  "path": "/against-thebes",
+  "url": "https://verdensteatret.com/against-thebes",
+  "slug": "against-thebes",
+  "status": 200,
+  "bytes": 76293,
+  "title": "7 Against Thebes &mdash; Verdensteatret"
+ },
+ {
+  "path": "/alphazet",
+  "url": "https://verdensteatret.com/alphazet",
+  "slug": "alphazet",
+  "status": 200,
+  "bytes": 88012,
+  "title": "\u03b1 \u03b6 &mdash; Verdensteatret"
+ },
+ {
+  "path": "/and-all-the-questionmarks",
+  "url": "https://verdensteatret.com/and-all-the-questionmarks",
+  "slug": "and-all-the-questionmarks",
+  "status": 200,
+  "bytes": 167831,
+  "title": "And all the Questionmarks... &mdash; Verdensteatret"
+ },
+ {
+  "path": "/and-all-the-questionmarks-started-to-sing-photos",
+  "url": "https://verdensteatret.com/and-all-the-questionmarks-started-to-sing-photos",
+  "slug": "and-all-the-questionmarks-started-to-sing-photos",
+  "status": 200,
+  "bytes": 121978,
+  "title": "Gallery_And All The Questionmarks Started to Sing Photos &mdash; Verdensteatret"
+ },
+ {
+  "path": "/article-a-situation-in-the-machine",
+  "url": "https://verdensteatret.com/article-a-situation-in-the-machine",
+  "slug": "article-a-situation-in-the-machine",
+  "status": 200,
+  "bytes": 85335,
+  "title": "Article A Situation in the Machine &mdash; Verdensteatret"
+ },
+ {
+  "path": "/article-minne-og-imaginasjon-i-teatrale-rom",
+  "url": "https://verdensteatret.com/article-minne-og-imaginasjon-i-teatrale-rom",
+  "slug": "article-minne-og-imaginasjon-i-teatrale-rom",
+  "status": 200,
+  "bytes": 81923,
+  "title": "Article Minne og imaginasjon i teatrale rom &mdash; Verdensteatret"
+ },
+ {
+  "path": "/article-performative-installasjoner",
+  "url": "https://verdensteatret.com/article-performative-installasjoner",
+  "slug": "article-performative-installasjoner",
+  "status": 200,
+  "bytes": 85719,
+  "title": "Article Performative Installasjoner &mdash; Verdensteatret"
+ },
+ {
+  "path": "/article-verdensteatret-og-kunsten-vre",
+  "url": "https://verdensteatret.com/article-verdensteatret-og-kunsten-vre",
+  "slug": "article-verdensteatret-og-kunsten-vre",
+  "status": 200,
+  "bytes": 96588,
+  "title": "Article Verdensteatret og kunsten \u00e5 v\u00e6re &mdash; Verdensteatret"
+ },
+ {
+  "path": "/article-verdensteatret-symphony-of-the-senses",
+  "url": "https://verdensteatret.com/article-verdensteatret-symphony-of-the-senses",
+  "slug": "article-verdensteatret-symphony-of-the-senses",
+  "status": 200,
+  "bytes": 71235,
+  "title": "Article Verdensteatrets\u2019 Symphony of the Senses &mdash; Verdensteatret"
+ },
+ {
+  "path": "/articleanamenamedhannah",
+  "url": "https://verdensteatret.com/articleanamenamedhannah",
+  "slug": "articleanamenamedhannah",
+  "status": 200,
+  "bytes": 80943,
+  "title": "article-a-name-named-hannah &mdash; Verdensteatret"
+ },
+ {
+  "path": "/articles",
+  "url": "https://verdensteatret.com/articles",
+  "slug": "articles",
+  "status": 200,
+  "bytes": 81977,
+  "title": "Articles &mdash; Verdensteatret"
+ },
+ {
+  "path": "/bog-announce",
+  "url": "https://verdensteatret.com/bog-announce",
+  "slug": "bog-announce",
+  "status": 200,
+  "bytes": 80324,
+  "title": "Broen over gj\u00f8rme &mdash; Verdensteatret"
+ },
+ {
+  "path": "/bontelabo-lab",
+  "url": "https://verdensteatret.com/bontelabo-lab",
+  "slug": "bontelabo-lab",
+  "status": 200,
+  "bytes": 70371,
+  "title": "Bontelabo-lab &mdash; Verdensteatret"
+ },
+ {
+  "path": "/broen-over-gjrme",
+  "url": "https://verdensteatret.com/broen-over-gjrme",
+  "slug": "broen-over-gjrme",
+  "status": 200,
+  "bytes": 137097,
+  "title": "Broen over gj\u00f8rme &mdash; Verdensteatret"
+ },
+ {
+  "path": "/catalouges",
+  "url": "https://verdensteatret.com/catalouges",
+  "slug": "catalouges",
+  "status": 200,
+  "bytes": 75690,
+  "title": "Catalogues &mdash; Verdensteatret"
+ },
+ {
+  "path": "/concert-for-greenland",
+  "url": "https://verdensteatret.com/concert-for-greenland",
+  "slug": "concert-for-greenland",
+  "status": 200,
+  "bytes": 115372,
+  "title": "Concert For Greenland &mdash; Verdensteatret"
+ },
+ {
+  "path": "/concert-for-greenland-photos",
+  "url": "https://verdensteatret.com/concert-for-greenland-photos",
+  "slug": "concert-for-greenland-photos",
+  "status": 200,
+  "bytes": 87785,
+  "title": "Gallery_Concert For Greenland Photos &mdash; Verdensteatret"
+ },
+ {
+  "path": "/conntact",
+  "url": "https://verdensteatret.com/conntact",
+  "slug": "conntact",
+  "status": 200,
+  "bytes": 76117,
+  "title": "Contact &mdash; Verdensteatret"
+ },
+ {
+  "path": "/conversation-with-lisbeth-bodd-and-asle-nilsen",
+  "url": "https://verdensteatret.com/conversation-with-lisbeth-bodd-and-asle-nilsen",
+  "slug": "conversation-with-lisbeth-bodd-and-asle-nilsen",
+  "status": 200,
+  "bytes": 75319,
+  "title": "Conversation with Lisbeth Bodd and Asle Nilsen &mdash; Verdensteatret"
+ },
+ {
+  "path": "/currency",
+  "url": "https://verdensteatret.com/currency",
+  "slug": "currency",
+  "status": 200,
+  "bytes": 200832,
+  "title": "The Currency Building &mdash; Verdensteatret"
+ },
+ {
+  "path": "/cv-vt",
+  "url": "https://verdensteatret.com/cv-vt",
+  "slug": "cv-vt",
+  "status": 200,
+  "bytes": 88669,
+  "title": "C v &mdash; Verdensteatret"
+ },
+ {
+  "path": "/enter-ghost-exit-ghost-re-enter-ghost",
+  "url": "https://verdensteatret.com/enter-ghost-exit-ghost-re-enter-ghost",
+  "slug": "enter-ghost-exit-ghost-re-enter-ghost",
+  "status": 200,
+  "bytes": 115264,
+  "title": "Enter ghost, exit ghost, re-enter ghost &mdash; Verdensteatret"
+ },
+ {
+  "path": "/faustmassnamhe",
+  "url": "https://verdensteatret.com/faustmassnamhe",
+  "slug": "faustmassnamhe",
+  "status": 200,
+  "bytes": 71410,
+  "title": "Faust/Massnamhe &mdash; Verdensteatret"
+ },
+ {
+  "path": "/flat-sun",
+  "url": "https://verdensteatret.com/flat-sun",
+  "slug": "flat-sun",
+  "status": 200,
+  "bytes": 113697,
+  "title": "Flat sun &mdash; Verdensteatret"
+ },
+ {
+  "path": "/flotsam-of-the-future",
+  "url": "https://verdensteatret.com/flotsam-of-the-future",
+  "slug": "flotsam-of-the-future",
+  "status": 200,
+  "bytes": 73415,
+  "title": "Article Flotsam of the Future &mdash; Verdensteatret"
+ },
+ {
+  "path": "/front-1-1-1",
+  "url": "https://verdensteatret.com/front-1-1-1",
+  "slug": "front-1-1-1",
+  "status": 200,
+  "bytes": 94754,
+  "title": "Home_01_05_2014_c &mdash; Verdensteatret"
+ },
+ {
+  "path": "/front-1-2",
+  "url": "https://verdensteatret.com/front-1-2",
+  "slug": "front-1-2",
+  "status": 200,
+  "bytes": 93047,
+  "title": "Home_01_01_2013 &mdash; Verdensteatret"
+ },
+ {
+  "path": "/gallery-7-agianst-thebes",
+  "url": "https://verdensteatret.com/gallery-7-agianst-thebes",
+  "slug": "gallery-7-agianst-thebes",
+  "status": 200,
+  "bytes": 62727,
+  "title": "Gallery 7 Agianst Thebes &mdash; Verdensteatret"
+ },
+ {
+  "path": "/gallery-broen-over-gjrme",
+  "url": "https://verdensteatret.com/gallery-broen-over-gjrme",
+  "slug": "gallery-broen-over-gjrme",
+  "status": 200,
+  "bytes": 99815,
+  "title": "Gallery Broen over gj\u00f8rme &mdash; Verdensteatret"
+ },
+ {
+  "path": "/gallery-calcutta-snapshots-2011",
+  "url": "https://verdensteatret.com/gallery-calcutta-snapshots-2011",
+  "slug": "gallery-calcutta-snapshots-2011",
+  "status": 200,
+  "bytes": 106596,
+  "title": "Gallery Calcutta-snapshots-2011 &mdash; Verdensteatret"
+ },
+ {
+  "path": "/gallery-currency-building-2011",
+  "url": "https://verdensteatret.com/gallery-currency-building-2011",
+  "slug": "gallery-currency-building-2011",
+  "status": 200,
+  "bytes": 122824,
+  "title": "Gallery Currency-Building-2011 &mdash; Verdensteatret"
+ },
+ {
+  "path": "/gallery-faust-massnamhe",
+  "url": "https://verdensteatret.com/gallery-faust-massnamhe",
+  "slug": "gallery-faust-massnamhe",
+  "status": 200,
+  "bytes": 62714,
+  "title": "Gallery Faust-Massnamhe &mdash; Verdensteatret"
+ },
+ {
+  "path": "/gallery-orfeo",
+  "url": "https://verdensteatret.com/gallery-orfeo",
+  "slug": "gallery-orfeo",
+  "status": 200,
+  "bytes": 66342,
+  "title": "Gallery Orfeo &mdash; Verdensteatret"
+ },
+ {
+  "path": "/gallery-philoktetes",
+  "url": "https://verdensteatret.com/gallery-philoktetes",
+  "slug": "gallery-philoktetes",
+  "status": 200,
+  "bytes": 65239,
+  "title": "Gallery Philoktetes &mdash; Verdensteatret"
+ },
+ {
+  "path": "/gallery-regla",
+  "url": "https://verdensteatret.com/gallery-regla",
+  "slug": "gallery-regla",
+  "status": 200,
+  "bytes": 79315,
+  "title": "Gallery-Regla &mdash; Verdensteatret"
+ },
+ {
+  "path": "/gallery-the-october-trilogy",
+  "url": "https://verdensteatret.com/gallery-the-october-trilogy",
+  "slug": "gallery-the-october-trilogy",
+  "status": 200,
+  "bytes": 62766,
+  "title": "Gallery The October Trilogy &mdash; Verdensteatret"
+ },
+ {
+  "path": "/hannah",
+  "url": "https://verdensteatret.com/hannah",
+  "slug": "hannah",
+  "status": 200,
+  "bytes": 93049,
+  "title": "HANNAH &mdash; Verdensteatret"
+ },
+ {
+  "path": "/home21112014",
+  "url": "https://verdensteatret.com/home21112014",
+  "slug": "home21112014",
+  "status": 200,
+  "bytes": 85048,
+  "title": "Home_21_11_2014 &mdash; Verdensteatret"
+ },
+ {
+  "path": "/home21112014-1",
+  "url": "https://verdensteatret.com/home21112014-1",
+  "slug": "home21112014-1",
+  "status": 200,
+  "bytes": 73374,
+  "title": "Verdensteatret"
+ },
+ {
+  "path": "/homebog_copy",
+  "url": "https://verdensteatret.com/homebog_copy",
+  "slug": "homebog_copy",
+  "status": 200,
+  "bytes": 85056,
+  "title": "HomeBog_copy &mdash; Verdensteatret"
+ },
+ {
+  "path": "/imagination-and-memory-in-the-theatrical-place",
+  "url": "https://verdensteatret.com/imagination-and-memory-in-the-theatrical-place",
+  "slug": "imagination-and-memory-in-the-theatrical-place",
+  "status": 200,
+  "bytes": 98079,
+  "title": "Article Imagination and Memory in the Theatrical Place &mdash; Verdensteatret"
+ },
+ {
+  "path": "/interview-for-theater-der-zeit",
+  "url": "https://verdensteatret.com/interview-for-theater-der-zeit",
+  "slug": "interview-for-theater-der-zeit",
+  "status": 200,
+  "bytes": 76291,
+  "title": "Interview for Theater der Zeit &mdash; Verdensteatret"
+ },
+ {
+  "path": "/louder",
+  "url": "https://verdensteatret.com/louder",
+  "slug": "louder",
+  "status": 200,
+  "bytes": 123189,
+  "title": "Louder &mdash; Verdensteatret"
+ },
+ {
+  "path": "/louder-photos",
+  "url": "https://verdensteatret.com/louder-photos",
+  "slug": "louder-photos",
+  "status": 200,
+  "bytes": 88300,
+  "title": "Gallery_Louder Photos &mdash; Verdensteatret"
+ },
+ {
+  "path": "/lucida",
+  "url": "https://verdensteatret.com/lucida",
+  "slug": "lucida",
+  "status": 200,
+  "bytes": 104312,
+  "title": "Lucida &mdash; Verdensteatret"
+ },
+ {
+  "path": "/manifesto-magazine-english",
+  "url": "https://verdensteatret.com/manifesto-magazine-english",
+  "slug": "manifesto-magazine-english",
+  "status": 200,
+  "bytes": 62811,
+  "title": "Manifesto Magazine English &mdash; Verdensteatret"
+ },
+ {
+  "path": "/new-folder",
+  "url": "https://verdensteatret.com/new-folder",
+  "slug": "new-folder",
+  "status": 200,
+  "bytes": 75690,
+  "title": "Catalogues &mdash; Verdensteatret"
+ },
+ {
+  "path": "/new-work",
+  "url": "https://verdensteatret.com/new-work",
+  "slug": "new-work",
+  "status": 200,
+  "bytes": 81877,
+  "title": "New Work &mdash; Verdensteatret"
+ },
+ {
+  "path": "/orfeo",
+  "url": "https://verdensteatret.com/orfeo",
+  "slug": "orfeo",
+  "status": 200,
+  "bytes": 93375,
+  "title": "Orfeo &mdash; Verdensteatret"
+ },
+ {
+  "path": "/people",
+  "url": "https://verdensteatret.com/people",
+  "slug": "people",
+  "status": 200,
+  "bytes": 72086,
+  "title": "PEOPLE &mdash; Verdensteatret"
+ },
+ {
+  "path": "/philoktetes",
+  "url": "https://verdensteatret.com/philoktetes",
+  "slug": "philoktetes",
+  "status": 200,
+  "bytes": 81636,
+  "title": "Philoktetes &mdash; Verdensteatret"
+ },
+ {
+  "path": "/review-ethnic-voices-caress-and-collide",
+  "url": "https://verdensteatret.com/review-ethnic-voices-caress-and-collide",
+  "slug": "review-ethnic-voices-caress-and-collide",
+  "status": 200,
+  "bytes": 79720,
+  "title": "Review Ethnic voices caress and collide &mdash; Verdensteatret"
+ },
+ {
+  "path": "/review-fortellerorkesteret",
+  "url": "https://verdensteatret.com/review-fortellerorkesteret",
+  "slug": "review-fortellerorkesteret",
+  "status": 200,
+  "bytes": 67985,
+  "title": "Review Fortellerorkesteret &mdash; Verdensteatret"
+ },
+ {
+  "path": "/review-heiner-mller-against-aiskylos",
+  "url": "https://verdensteatret.com/review-heiner-mller-against-aiskylos",
+  "slug": "review-heiner-mller-against-aiskylos",
+  "status": 200,
+  "bytes": 72411,
+  "title": "Review Heiner M\u00fcller against Aiskylos? &mdash; Verdensteatret"
+ },
+ {
+  "path": "/review-interpid-on-myths-orfeo",
+  "url": "https://verdensteatret.com/review-interpid-on-myths-orfeo",
+  "slug": "review-interpid-on-myths-orfeo",
+  "status": 200,
+  "bytes": 69387,
+  "title": "Review Interpid on myths Orfeo &mdash; Verdensteatret"
+ },
+ {
+  "path": "/review-postcolonial-shadows",
+  "url": "https://verdensteatret.com/review-postcolonial-shadows",
+  "slug": "review-postcolonial-shadows",
+  "status": 200,
+  "bytes": 67605,
+  "title": "Review Postcolonial shadows &mdash; Verdensteatret"
+ },
+ {
+  "path": "/review-relaxed-and-disorderd-sofokles",
+  "url": "https://verdensteatret.com/review-relaxed-and-disorderd-sofokles",
+  "slug": "review-relaxed-and-disorderd-sofokles",
+  "status": 200,
+  "bytes": 67296,
+  "title": "Review Relaxed and disorderd Sofokles &mdash; Verdensteatret"
+ },
+ {
+  "path": "/review-timless-echoes-and-shadows",
+  "url": "https://verdensteatret.com/review-timless-echoes-and-shadows",
+  "slug": "review-timless-echoes-and-shadows",
+  "status": 200,
+  "bytes": 68272,
+  "title": "Review &quot;Timless echoes and shadows&quot; &mdash; Verdensteatret"
+ },
+ {
+  "path": "/review-tsalal-advanced-theatre-at-black-box-theatre-review-of",
+  "url": "https://verdensteatret.com/review-tsalal-advanced-theatre-at-black-box-theatre-review-of",
+  "slug": "review-tsalal-advanced-theatre-at-black-box-theatre-review-of",
+  "status": 200,
+  "bytes": 65375,
+  "title": "Review TSALAL  Advanced Theatre at  Black Box Theatre  Review of &mdash; Verdensteatret"
+ },
+ {
+  "path": "/reviews",
+  "url": "https://verdensteatret.com/reviews",
+  "slug": "reviews",
+  "status": 200,
+  "bytes": 86651,
+  "title": "Reviews &mdash; Verdensteatret"
+ },
+ {
+  "path": "/reviews-enter-ghost",
+  "url": "https://verdensteatret.com/reviews-enter-ghost",
+  "slug": "reviews-enter-ghost",
+  "status": 200,
+  "bytes": 69257,
+  "title": "Reviews Enter Ghost &mdash; Verdensteatret"
+ },
+ {
+  "path": "/reviews-flat-sun",
+  "url": "https://verdensteatret.com/reviews-flat-sun",
+  "slug": "reviews-flat-sun",
+  "status": 200,
+  "bytes": 69328,
+  "title": "Reviews Flat Sun &mdash; Verdensteatret"
+ },
+ {
+  "path": "/reviews-hannah",
+  "url": "https://verdensteatret.com/reviews-hannah",
+  "slug": "reviews-hannah",
+  "status": 200,
+  "bytes": 75598,
+  "title": "Reviews HANNAH &mdash; Verdensteatret"
+ },
+ {
+  "path": "/reviews-louder",
+  "url": "https://verdensteatret.com/reviews-louder",
+  "slug": "reviews-louder",
+  "status": 200,
+  "bytes": 86287,
+  "title": "Reviews louder &mdash; Verdensteatret"
+ },
+ {
+  "path": "/reviews-tmt",
+  "url": "https://verdensteatret.com/reviews-tmt",
+  "slug": "reviews-tmt",
+  "status": 200,
+  "bytes": 69982,
+  "title": "Reviews TMT &mdash; Verdensteatret"
+ },
+ {
+  "path": "/rewievs-and-all-the-questionmarks",
+  "url": "https://verdensteatret.com/rewievs-and-all-the-questionmarks",
+  "slug": "rewievs-and-all-the-questionmarks",
+  "status": 200,
+  "bytes": 125747,
+  "title": "Review And All the Questionmarks &mdash; Verdensteatret"
+ },
+ {
+  "path": "/rewievs-broen-over-gjrme",
+  "url": "https://verdensteatret.com/rewievs-broen-over-gjrme",
+  "slug": "rewievs-broen-over-gjrme",
+  "status": 200,
+  "bytes": 74804,
+  "title": "Review Broen over gj\u00f8rme &mdash; Verdensteatret"
+ },
+ {
+  "path": "/rewievs-of-consert-for-greenland",
+  "url": "https://verdensteatret.com/rewievs-of-consert-for-greenland",
+  "slug": "rewievs-of-consert-for-greenland",
+  "status": 200,
+  "bytes": 84643,
+  "title": "Review of Consert for Greenland &mdash; Verdensteatret"
+ },
+ {
+  "path": "/rgla",
+  "url": "https://verdensteatret.com/rgla",
+  "slug": "rgla",
+  "status": 200,
+  "bytes": 106675,
+  "title": "R\u00e9gla &mdash; Verdensteatret"
+ },
+ {
+  "path": "/schedule",
+  "url": "https://verdensteatret.com/schedule",
+  "slug": "schedule",
+  "status": 200,
+  "bytes": 106172,
+  "title": "Schedule &mdash; Verdensteatret"
+ },
+ {
+  "path": "/seeing-sound",
+  "url": "https://verdensteatret.com/seeing-sound",
+  "slug": "seeing-sound",
+  "status": 200,
+  "bytes": 100741,
+  "title": "Seeing Sound &mdash; Verdensteatret"
+ },
+ {
+  "path": "/snapshots-kolkata",
+  "url": "https://verdensteatret.com/snapshots-kolkata",
+  "slug": "snapshots-kolkata",
+  "status": 200,
+  "bytes": 160565,
+  "title": "Snapshots Kolkata &mdash; Verdensteatret"
+ },
+ {
+  "path": "/the-october-trilogy",
+  "url": "https://verdensteatret.com/the-october-trilogy",
+  "slug": "the-october-trilogy",
+  "status": 200,
+  "bytes": 88650,
+  "title": "The October Trilogy &mdash; Verdensteatret"
+ },
+ {
+  "path": "/the-telling-orchestra",
+  "url": "https://verdensteatret.com/the-telling-orchestra",
+  "slug": "the-telling-orchestra",
+  "status": 200,
+  "bytes": 137543,
+  "title": "The Telling Orchestra &mdash; Verdensteatret"
+ },
+ {
+  "path": "/the-telling-orchestra-photos",
+  "url": "https://verdensteatret.com/the-telling-orchestra-photos",
+  "slug": "the-telling-orchestra-photos",
+  "status": 200,
+  "bytes": 104283,
+  "title": "Gallery_The Telling Orchestra photos &mdash; Verdensteatret"
+ },
+ {
+  "path": "/trust-me-tomorrow",
+  "url": "https://verdensteatret.com/trust-me-tomorrow",
+  "slug": "trust-me-tomorrow",
+  "status": 200,
+  "bytes": 138082,
+  "title": "Trust me tomorrow &mdash; Verdensteatret"
+ },
+ {
+  "path": "/tsalal",
+  "url": "https://verdensteatret.com/tsalal",
+  "slug": "tsalal",
+  "status": 200,
+  "bytes": 105772,
+  "title": "Tsalal &mdash; Verdensteatret"
+ },
+ {
+  "path": "/tsalal-photos",
+  "url": "https://verdensteatret.com/tsalal-photos",
+  "slug": "tsalal-photos",
+  "status": 200,
+  "bytes": 81022,
+  "title": "Gallery_Tsalal &mdash; Verdensteatret"
+ }
+]

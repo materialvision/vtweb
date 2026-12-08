@@ -1,0 +1,14 @@
+{%- comment -%}
+  Minimal image lightbox (replaces the Squarespace gallery lightbox).
+  Controlled by assets/js/gallery.js. Progressive-enhancement: gallery links
+  work as plain links if JS is disabled.
+{%- endcomment -%}
+<div id="vt-lightbox" class="vt-lightbox" aria-hidden="true" role="dialog" aria-label="Image viewer">
+  <button class="vt-lb-close" type="button" aria-label="Close">&times;</button>
+  <button class="vt-lb-prev" type="button" aria-label="Previous">&#8249;</button>
+  <button class="vt-lb-next" type="button" aria-label="Next">&#8250;</button>
+  <figure class="vt-lb-figure">
+    <img class="vt-lb-img" src="" alt="">
+    <figcaption class="vt-lb-caption"></figcaption>
+  </figure>
+</div>

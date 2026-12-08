@@ -1,0 +1,62 @@
+{%- comment -%}
+  Site navigation, migrated from the Squarespace menu.
+  Renders a desktop top-nav (hover dropdown folders) and a mobile drawer
+  (native <details>, no JS). Active state derived from page.url; a folder is
+  active when any of its children matches.
+{%- endcomment -%}
+{%- assign cur = page.url | default: '/' -%}
+{%- if cur == '/index.html' -%}{%- assign cur = '/' -%}{%- endif -%}
+
+<nav class="site-nav desktop-nav" aria-label="Primary">
+  <ul>
+    {%- for item in site.data.navigation -%}
+      {%- assign item_active = false -%}
+      {%- if item.url -%}
+        {%- if item.url == cur -%}{%- assign item_active = true -%}{%- endif -%}
+      {%- endif -%}
+      {%- if item.children -%}
+        {%- for child in item.children -%}
+          {%- if child.url == cur -%}{%- assign item_active = true -%}{%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+      <li class="{% if item.children %}folder-collection{% else %}page-collection{% endif %}{% if item_active %} active-link{% endif %}">
+        {%- if item.children -%}
+          <span class="folder-title">{{ item.title }}</span>
+          <div class="subnav">
+            <ul>
+              {%- for child in item.children -%}
+                <li class="{% if child.url == cur %}active-link{% endif %}"><a href="{{ child.url }}">{{ child.title }}</a></li>
+              {%- endfor -%}
+            </ul>
+          </div>
+        {%- else -%}
+          <a href="{{ item.url }}">{{ item.title }}</a>
+        {%- endif -%}
+      </li>
+    {%- endfor -%}
+  </ul>
+</nav>
+
+<nav class="site-nav mobile-nav" aria-label="Mobile">
+  <details class="mobile-menu">
+    <summary>Menu</summary>
+    <ul>
+      {%- for item in site.data.navigation -%}
+        {%- if item.children -%}
+          <li class="folder-collection">
+            <details class="folder">
+              <summary>{{ item.title }}</summary>
+              <ul>
+                {%- for child in item.children -%}
+                  <li class="{% if child.url == cur %}active-link{% endif %}"><a href="{{ child.url }}">{{ child.title }}</a></li>
+                {%- endfor -%}
+              </ul>
+            </details>
+          </li>
+        {%- else -%}
+          <li class="page-collection {% if item.url == cur %}active-link{% endif %}"><a href="{{ item.url }}">{{ item.title }}</a></li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+  </details>
+</nav>

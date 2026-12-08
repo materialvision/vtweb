@@ -1,0 +1,64 @@
+# Site navigation (migrated from the Squarespace nav). URLs use trailing slashes
+# to match the directory-style permalinks of the Jekyll build.
+- title: Home
+  url: /
+- title: About us
+  url: /about-us/
+- title: C v
+  url: /cv-vt/
+- title: Schedule
+  url: /schedule/
+- title: Productions
+  children:
+    - title: Lucida
+      url: /lucida/
+    - title: Flat sun
+      url: /flat-sun/
+    - title: α ζ
+      url: /alphazet/
+    - title: Enter ghost, exit ghost, re-enter ghost
+      url: /enter-ghost-exit-ghost-re-enter-ghost/
+    - title: Trust me tomorrow
+      url: /trust-me-tomorrow/
+    - title: HANNAH
+      url: /hannah/
+    - title: Broen over gjørme
+      url: /broen-over-gjrme/
+    - title: Bontelabo-lab
+      url: /bontelabo-lab/
+    - title: And all the Questionmarks...
+      url: /and-all-the-questionmarks/
+    - title: Louder
+      url: /louder/
+    - title: The Telling Orchestra
+      url: /the-telling-orchestra/
+    - title: Concert For Greenland
+      url: /concert-for-greenland/
+    - title: Tsalal
+      url: /tsalal/
+    - title: Régla
+      url: /rgla/
+    - title: Faust/Massnamhe
+      url: /faustmassnamhe/
+    - title: Philoktetes
+      url: /philoktetes/
+    - title: Orfeo
+      url: /orfeo/
+    - title: 7 Against Thebes
+      url: /against-thebes/
+    - title: The October Trilogy
+      url: /the-october-trilogy/
+- title: Text
+  children:
+    - title: Catalogues
+      url: /catalouges/
+    - title: Articles
+      url: /articles/
+    - title: Reviews
+      url: /reviews/
+- title: PEOPLE
+  url: /people/
+- title: Seeing Sound
+  url: /seeing-sound/
+- title: Contact
+  url: /conntact/

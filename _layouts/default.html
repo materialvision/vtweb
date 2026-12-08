@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+<head>
+  {%- include head.html -%}
+</head>
+<body class="{% if page.url == '/' or page.url == '/index.html' %}template-home{% else %}template-page{% endif %}">
+  <div id="canvas">
+
+    <header id="header">
+      <div id="logo">
+        <h1 class="logo"><a href="{{ '/' | relative_url }}">{{ site.title }}</a></h1>
+      </div>
+      {%- include navigation.html -%}
+    </header>
+
+    <section id="page" role="main" data-content-field="main-content">
+      {{ content }}
+    </section>
+
+    {%- include footer.html -%}
+
+  </div>
+
+  {%- include lightbox.html -%}
+
+  <script src="{{ '/assets/js/gallery.js' | relative_url }}" defer></script>
+</body>
+</html>
