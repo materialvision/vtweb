@@ -1,5 +1,8 @@
 source "https://rubygems.org"
 
+# Pin the Ruby line DigitalOcean's buildpack uses (3.3.x — verified locally).
+ruby "~> 3.3.0"
+
 # Jekyll static site generator (Verdensteatret site, migrated from Squarespace).
 # Custom layout in _layouts/ — no remote theme dependency.
 gem "jekyll", "~> 4.4.0"
